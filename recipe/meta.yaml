@@ -1,6 +1,6 @@
 {% set name = "pynwb" %}
-{% set version = "4.2.0" %}
-{% set sha256 = "681e86b73cf21fc607003936ac9e575efdb64d3d01001bfa351862d40f9b5e7e" %}
+{% set version = "4.3.0" %}
+{% set sha256 = "53a8ec0fe3780aa5f58f7f8bef51eb8ac0f7d5009cd1f85036baa04b761c2b35" %}
 {% set python_min = "3.10" %}
 
 package:
